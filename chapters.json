@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Start here",
+    "file": "start.md",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "1. Arithmetic costs and integer structure",
+    "part": "Arithmetic foundations"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "2. Finite fields and modular squares",
+    "part": "Arithmetic foundations"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "3. Historical encryption and invertibility",
+    "part": "Historical cryptosystems"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "4. Public keys and computational assumptions",
+    "part": "Historical cryptosystems"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "5. Testing primality and understanding factorization",
+    "part": "Primality and curves"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "6. Elliptic curves as finite groups",
+    "part": "Primality and curves"
+  }
+]
